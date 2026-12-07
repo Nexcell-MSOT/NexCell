@@ -388,25 +388,25 @@ function getInitialsAvatar(name) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 720" width="560" height="720">
     <defs>
       <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#0b0f1d"/>
-        <stop offset="50%" stop-color="#111936"/>
-        <stop offset="100%" stop-color="#070a14"/>
+        <stop offset="0%" stop-color="#14151c"/>
+        <stop offset="50%" stop-color="#222533"/>
+        <stop offset="100%" stop-color="#14151c"/>
       </linearGradient>
       <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#4a7cff"/>
-        <stop offset="100%" stop-color="#00d2ff"/>
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="100%" stop-color="#a3a7ba"/>
       </linearGradient>
       <radialGradient id="cg" cx="50%" cy="45%" r="50%">
-        <stop offset="0%" stop-color="rgba(74,124,255,0.25)"/>
-        <stop offset="100%" stop-color="rgba(74,124,255,0)"/>
+        <stop offset="0%" stop-color="rgba(255,255,255,0.12)"/>
+        <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
       </radialGradient>
     </defs>
     <rect width="100%" height="100%" fill="url(#bg)"/>
     <circle cx="280" cy="320" r="160" fill="url(#cg)"/>
-    <circle cx="280" cy="320" r="100" fill="none" stroke="url(#g)" stroke-width="3" stroke-dasharray="6 4" opacity="0.6"/>
-    <circle cx="280" cy="320" r="92" fill="#0d142b" stroke="rgba(74,124,255,0.3)" stroke-width="2"/>
+    <circle cx="280" cy="320" r="100" fill="none" stroke="url(#g)" stroke-width="2" stroke-dasharray="6 4" opacity="0.6"/>
+    <circle cx="280" cy="320" r="92" fill="#1e212c" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
     <text x="280" y="345" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="64" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="2">${initials}</text>
-    <text x="280" y="470" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="16" font-weight="600" fill="#88a0db" text-anchor="middle" letter-spacing="3">NEXCELL MEMBER</text>
+    <text x="280" y="470" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="16" font-weight="600" fill="#a3a7ba" text-anchor="middle" letter-spacing="3">NEXCELL MEMBER</text>
   </svg>`;
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 }
